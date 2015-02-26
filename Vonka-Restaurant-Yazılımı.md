@@ -1,0 +1,1 @@
+Vonka yazılım Restaurant larda yıllardır güvenle kullanılmaktadir.
